@@ -24,7 +24,7 @@
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 - 💻 Building web apps with Python and modern web tech
 - 🌱 Currently learning Django / Flask, React and SQL
 - 🧠 Practicing Data Structures and Algorithms
@@ -38,7 +38,7 @@
 
 **Backend:** Django, Flask, REST APIs
 
-**Frontend:** React.js, HTML5, CSS3
+**Frontend:** React.js, HTML5, CSS3, BootStrap,
 
 **Databases:** MySQL, PostgreSQL, MongoDB
 
