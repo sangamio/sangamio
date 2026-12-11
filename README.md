@@ -11,7 +11,7 @@
   &nbsp;&nbsp;&nbsp;
   <a href="https://www.codechef.com/users/sangamshah234"><img src="cc.png" width="24" height="24" alt="CodeChef"/> CodeChef</a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://www.hackerearth.com/@sangam_34"><img src="he.jpg" width="24" height="24" alt="HackerEarth"/> HackerEarth</a>
+  <a href="https://www.hackerearth.com/@sangam_34/"><img src="he.jpg" width="24" height="24" alt="HackerEarth"/> HackerEarth</a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://codeforces.com/profile/sangam_34"><img src="codeforces.png" width="24" height="24" alt="Codeforces"/> Codeforces</a>
   &nbsp;&nbsp;&nbsp;
