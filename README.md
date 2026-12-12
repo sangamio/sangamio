@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://leetcode.com/u/LEETCODE_USERNAME"><img src="leetcode.png" width="24" height="24" alt="LeetCode"/> LeetCode</a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://www.geeksforgeeks.org/profile/sangamshah213"><img src="gfg.png" width="24" height="24" alt="GeeksforGeeks"/> GeeksforGeeks</a>
+  <a href="https://www.geeksforgeeks.org/profile/sangamshah213?tab=activity"><img src="gfg.png" width="24" height="24" alt="GeeksforGeeks"/> GeeksforGeeks</a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://www.hackerrank.com/profile/sangam_34"><img src="hc.png" width="24" height="24" alt="HackerRank"/> HackerRank</a>
   &nbsp;&nbsp;&nbsp;
