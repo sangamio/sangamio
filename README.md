@@ -63,7 +63,7 @@
 
 ## 🌐 Connect With Me
 
-[LinkedIn](https://www.linkedin.com/in/shahusangam) | [Instagram](https://www.instagram.com/sr_sangam.xl/)
+[LinkedIn](https://www.linkedin.com/in/shahusangam)
 
 ---
 
