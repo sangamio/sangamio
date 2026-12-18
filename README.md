@@ -18,7 +18,7 @@
   <a href="https://classroom.coderide.in/student/dashboard"><img src="coderide.png" width="24" height="24" alt="Coderide"/> Coderide</a>
 </p>
 
-# Hi, I'm Sangam 👋
+# Hi, I'm Sangam 
 
 ### Aspiring Python Full-Stack Developer | Building and Learning 🚀
 
