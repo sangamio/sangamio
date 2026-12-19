@@ -34,7 +34,7 @@
 
 ## 🛠️ Tech Stack
 
-**Languages:** Python, JavaScript, SQL, HTML, CSS
+**Languages:** Python, JavaScript, SQL,
 
 **Backend:** Django, Flask, REST APIs
 
@@ -42,7 +42,7 @@
 
 **Databases:** MySQL, PostgreSQL, MongoDB
 
-**Tools:** Git, GitHub, VS Code, Postman
+**Tools:** Git, GitHub, VS Code, 
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,django,flask,js,react,html,css,mysql,postgres,mongodb,git,github,vscode" />
